@@ -124,8 +124,8 @@ Some of the toys which I play with are ASP.NET Clean Architecture with Minimal A
 <!-- <table>
   <tr>
     <td>
-      <img src="https://activity-graph.herokuapp.com/graph?username=sumanshekhar698&bg_color=0D1117&color=5BCDEC&line=89bd0f&point=FFFFFF&hide_border=true" />
-      <img src="https://activity-graph.herokuapp.com/graph?username=sumanshekhar698&theme=github&hide_border=true&bg_color=0D1117area_color=89bd0f&line=89bd0f&point=fff000&color=89bd0f&hide_border=true">
+      <img src="https://activity-graph.herokuapp.com/graph?username=bheshrajup&bg_color=0D1117&color=5BCDEC&line=89bd0f&point=FFFFFF&hide_border=true" />
+      <img src="https://activity-graph.herokuapp.com/graph?username=bheshrajup&theme=github&hide_border=true&bg_color=0D1117area_color=89bd0f&line=89bd0f&point=fff000&color=89bd0f&hide_border=true">
     </td>
   </tr>
 </table>
@@ -136,10 +136,10 @@ Some of the toys which I play with are ASP.NET Clean Architecture with Minimal A
 <table>
   <tr>
    <td>
-     <img src="https://github-readme-stats.vercel.app/api?username=sumanshekhar698&show_icons=true&theme=synthwave&hide_border=true" />
+     <img src="https://github-readme-stats.vercel.app/api?username=bheshrajup&show_icons=true&theme=synthwave&hide_border=true" />
    </td>
    <td>
-     <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumanshekhar698&theme=merko&hide_border=true&show_icons=true" />    
+     <img src="https://github-readme-streak-stats.herokuapp.com/?user=bheshrajup&theme=merko&hide_border=true&show_icons=true" />    
    </td>
  </tr>
 </table>
@@ -150,9 +150,9 @@ Some of the toys which I play with are ASP.NET Clean Architecture with Minimal A
 
 <h2 align="center">Save my commits from 🐍nakey 🥺</h2>
 
-![snake gif](https://github.com/sumanshekhar698/sumanshekhar698/blob/output/github-contribution-grid-snake.svg)
+![snake gif](https://github.com/bheshrajup/bheshrajup/blob/output/github-contribution-grid-snake.svg)
 
-<img src="https://github.com/sumanshekhar698/sumanshekhar698/blob/main/assets/snake.gif" width="50"></h2> -->
+<img src="https://github.com/bheshrajup/bheshrajup/blob/main/assets/snake.gif" width="50"></h2> -->
 
 
 
@@ -165,5 +165,3 @@ Some of the toys which I play with are ASP.NET Clean Architecture with Minimal A
 
 (Be sure to click on it for the infinite scrolling version.) -->
 
-<!-- ReadMe Generator -->
-<!-- https://rahuldkjain.github.io/gh-profile-readme-generator/ -->
