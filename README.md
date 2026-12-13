@@ -108,13 +108,10 @@ Some of the toys which I play with are ASP.NET Clean Architecture with Minimal A
 <i><h3 align="right">Connect with me</h3></i>
 
 <p align="right">
-  <a href="[https://www.linkedin.com/in/bheshraj/]">
+  <a href="https://www.linkedin.com/in/bheshraj/">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://stackoverflow.com/users/19126942/suman-shekhar">
-    <img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/suman_shekhar_">
+  <a href="https://x.com/Achinaru_A">
     <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white" />
   </a>
 </p>
