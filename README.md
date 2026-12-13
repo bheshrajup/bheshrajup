@@ -16,7 +16,7 @@
   <img src="https://profile-counter.glitch.me/sumanshekhar698/count.svg" />
 </p> -->
 
-<p align="right"> <img src="https://komarev.com/ghpvc/?username=sumanshekhar698&label=Profile%20views&color=0e75b6&style=flat" alt="sumanshekhar" /> </p>
+<p align="right"> <img src="https://komarev.com/ghpvc/?username=bheshrajup&label=Profile%20views&color=0e75b6&style=flat" alt="sumanshekhar" /> </p>
 
 <!-- <p align="right">
    <img src="https://badges.pufler.dev/visits/sumanshekhar698/sumanshekhar698"/>
