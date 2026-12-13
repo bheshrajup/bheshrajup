@@ -64,13 +64,9 @@ Some of the toys which I play with are Spring framework and Dropwizard.
     <img src="https://skillicons.dev/icons?i=dotnet,angular,react,postgres,docker,linux" alt="Tech stack" />
   </a>
 </p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server" />
-</p>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,gradle,idea,eclipse,vscode,vim,redis,mongodb,mysql,html,css,js,nodejs,graphql,bootstrap,py,docker,netlify,git,stackoverflow,nginx,jenkins&perline=12" /></a>
+    <img src="https://skillicons.dev/icons?i=gradle,idea,eclipse,vscode,vim,redis,mongodb,mysql,html,css,js,nodejs,graphql,bootstrap,py,netlify,git,stackoverflow,nginx,jenkins&perline=12" /></a>
   </p>
 
   <!-- :zap:  -->
