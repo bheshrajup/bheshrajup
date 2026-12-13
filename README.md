@@ -39,7 +39,7 @@
 I enjoy learning new technologies and exploring tech.
 Some of the toys which I play with are ASP.NET Clean Architecture with Minimal APIs.
 
-- 🔭 I’m working on Building web apps using Java tech stack.
+- 🔭 I’m working on Building web apps using ASP.NET tech stack.
 - ⚡ Fun fact: I love ice cream while coding to make the code look cool🧊 😸
 
 <!-- Tech Stack -->
