@@ -30,7 +30,12 @@
 <!-- <img src="https://octodex.github.com/images/luchadortocat.png" width="300" align="right"> -->
 <img src="https://octodex.github.com/images/murakamicat.png" width="300" align="right">
 
-📍I am Bheshraj from Nepal, and I do FullStack development.
+📍 I'm Bheshraj, a full-stack developer and QA Automation Engineer from Nepal.
+
+- 🛠️ Building with ASP.NET Core, Clean Architecture and Minimal APIs
+- 🧪 Automating tests with Playwright, Selenium, Cypress and pytest
+- 🌱 Always learning and exploring new tech.
+  
 I enjoy learning new technologies and exploring tech.
 Some of the toys which I play with are ASP.NET Clean Architecture with Minimal APIs.
 
